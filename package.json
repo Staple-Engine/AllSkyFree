@@ -1,0 +1,11 @@
+{
+	"name": "com.staple.mypackage",
+	"version": "1.0.0",
+	"description": "A Staple Engine package",
+	"displayName": "My Package",
+	"minStapleVersion": "0.2",
+	"author": "Staple Engine",
+	"dependencies": [],
+	"keywords": "template",
+	"license": "MIT"
+}
