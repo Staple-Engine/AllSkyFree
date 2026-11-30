@@ -1,0 +1,15 @@
+{
+  "shader": "d3d02e32-6a58-4de9-847d-897acb702eea",
+  "parameters": {
+    "sky": {
+      "type": "Texture",
+      "textureValue": "da7d71da-8034-4ecf-962c-d4a9401df92a",
+      "source": "Uniform"
+    }
+  },
+  "enabledShaderVariants": [],
+  "cullingMode": "None",
+  "overrideShaderRenderQueue": false,
+  "renderQueue": "Opaque",
+  "renderQueueOffset": 0
+}

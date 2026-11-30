@@ -1,11 +1,11 @@
 {
-	"name": "com.staple.mypackage",
+	"name": "com.staple.allskyfree",
 	"version": "1.0.0",
-	"description": "A Staple Engine package",
-	"displayName": "My Package",
+	"description": "AllSky Free version ported to Staple",
+	"displayName": "AllSky Free",
 	"minStapleVersion": "0.2",
-	"author": "Staple Engine",
+	"author": "Richard Whitelock",
 	"dependencies": [],
-	"keywords": "template",
+	"keywords": "sky skybox",
 	"license": "MIT"
 }
